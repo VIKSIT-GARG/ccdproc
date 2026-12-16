@@ -121,6 +121,8 @@ Other Changes and Additions
 Bug Fixes
 ^^^^^^^^^
 
+- ``combine`` now slices per-pixel weights along with the image data when
+  ``mem_limit`` requires multiple tiles. [#1048]
 - Masks set by ``ccdproc`` functions, except the deprecated ``rebin``, now
   follow the array library and device of the data, with their shape checked;
   a mask that cannot, such as a CuPy mask with NumPy data, raises. For masked
